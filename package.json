@@ -18,5 +18,8 @@
     "@yarnpkg/shell": "4.1.4",
     "typescript": "7.0.2"
   },
+  "resolutions": {
+    "tar": "^8.0.0"
+  },
   "packageManager": "yarn@4.19.0"
 }
