@@ -11,15 +11,15 @@
     "typecheck": "tsc"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@tsconfig/strictest": "2.0.9",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@yarnpkg/core": "4.9.3",
     "@yarnpkg/shell": "4.1.4",
     "typescript": "7.0.2"
   },
   "packageManager": "yarn@4.19.0",
   "resolutions": {
-    "tar": "8.1.4"
+    "tar": "8.1.8"
   }
 }
