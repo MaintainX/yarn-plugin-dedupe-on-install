@@ -20,6 +20,6 @@
   },
   "packageManager": "yarn@4.19.0",
   "resolutions": {
-    "tar": "8.1.12"
+    "tar": "8.2.1"
   }
 }
